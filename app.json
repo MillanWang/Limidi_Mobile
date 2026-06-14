@@ -36,11 +36,21 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "package": "com.millanwang.limidi"
+      "package": "com.millanwang.limidi",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/images/favicon.png"
     },
-    "plugins": ["expo-asset", "expo-camera", "expo-font", "expo-web-browser"]
+    "plugins": ["expo-asset", "expo-camera", "expo-font", "expo-web-browser"],
+    "extra": {
+      "eas": {
+        "projectId": "0be7b8ec-8667-4976-a5fe-07ceec4110ba"
+      }
+    },
+    "owner": "millanwang"
   }
 }
