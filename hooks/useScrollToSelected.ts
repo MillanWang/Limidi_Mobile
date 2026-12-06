@@ -1,5 +1,5 @@
 import { useEffect, useRef, RefObject } from "react";
-import { ScrollView } from "react-native";
+import type { ScrollViewInstance } from "react-native";
 
 /**
  * Hook to scroll to a selected item in a ScrollView on initial load
@@ -15,7 +15,7 @@ export function useScrollToSelected<T>(props: {
   compareFn?: (item: T, selected: T) => boolean;
   itemHeight?: number;
   offset?: number;
-}): RefObject<ScrollView | null> {
+}): RefObject<ScrollViewInstance | null> {
   const {
     items,
     selectedItem,
@@ -23,7 +23,7 @@ export function useScrollToSelected<T>(props: {
     compareFn,
     offset = 20,
   } = props;
-  const scrollViewRef = useRef<ScrollView>(null);
+  const scrollViewRef = useRef<ScrollViewInstance>(null);
 
   useEffect(() => {
     const findIndex = compareFn

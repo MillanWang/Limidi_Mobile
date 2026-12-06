@@ -65,7 +65,7 @@ export function ConnectionCodeScanner(props: { onCancel: () => void }) {
     <View style={styles.scannerRoot}>
       <CameraView
         onBarcodeScanned={handleBarCodeScanned}
-        style={StyleSheet.absoluteFillObject}
+        style={StyleSheet.absoluteFill}
         barcodeScannerSettings={{
           barcodeTypes: ["qr"],
         }}

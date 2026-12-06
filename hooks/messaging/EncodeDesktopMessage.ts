@@ -5,7 +5,7 @@ import type {
   MidiNoteProps,
 } from "../../constants/MIDI_Notes";
 
-global.Buffer = Buffer;
+Object.assign(globalThis, { Buffer });
 
 export const encodeMidiNote = ({
   noteNumber,
